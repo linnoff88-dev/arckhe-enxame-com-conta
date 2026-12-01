@@ -1,6 +1,6 @@
 # enxame-com-conta
 
-[![A conta do enxame](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/guia/)
+[![A conta do enxame](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -87,7 +87,7 @@ python3 -m unittest discover -s tests -v
 
 ## Relacionado
 
-- [enxame-antigravity](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/guia/): a Ficha do Enxame para o /swarm do
+- [enxame-antigravity](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/guia/index.html): a Ficha do Enxame para o /swarm do
   Google (dono por pedaço, quem confere, quando parar).
 
 Licença MIT · ARCKHÉ AI — conteúdo aberto e gratuito.
