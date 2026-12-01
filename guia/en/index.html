@@ -1,31 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Enxame com Conta — the idea is brilliant, the bill isn't</title>
 <meta name="description" content="Before building an AI agent swarm, fill out the Cost Sheet: see if it is worth it, estimate its cost compared with a single agent, set a budget and a brake, and measure the cost per useful result. Free Python kit, no API.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -53,8 +54,8 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
-  body.light .btn{background:#FACC15;color:#1a1206}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  body.light .btn{background:#6C67BD;color:#0a0a14}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1100px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -94,7 +95,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere;font-size:.88em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -109,7 +110,7 @@
   .phase .d strong{display:block;margin-bottom:.2em}
   .phase .d span{color:var(--mut);font-size:.92rem}
   .note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amb);border-radius:12px;padding:14px 18px;margin:0 0 24px;color:var(--txt);font-size:.95rem}
-  body.light .note{border-left-color:#EAB308;background:#FEF9C3}
+  body.light .note{border-left-color:#6C67BD;background:#6C67BD}
   .note.warn{border-left-color:#f28b82}
   .tbl{width:100%;border-collapse:collapse;font-size:.92rem}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
@@ -170,7 +171,7 @@
     <a class="sec" href="#tecnico">Kit (technical)</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/enxame-com-conta" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-enxame-com-conta" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -183,17 +184,17 @@
       <p class="lead">The video shows ten agents working together. It doesn't show the bill. Each agent rereads everything, talks to the others, and redoes what went wrong. You pay for every word. The Cost Sheet, with two free scripts, calculates the cost before you run anything and puts a brake on spending.</p>
       <div class="cta">
         <a class="btn" href="#custo">Understand it in 5 minutes</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/enxame-com-conta" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-enxame-com-conta" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Swarm bill: an office building at night surrounded by a swarm of small golden robots, with a long bill coming out of a window"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Swarm bill: an office building at night surrounded by a swarm of small golden robots, with a long bill coming out of a window"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In short</span>
   <p>An <strong>agent swarm</strong> is a group of AIs working together on the same task, each handling one part. It works, but costs much more: Anthropic measured about <strong>15 times</strong> more text processed than a regular chat. The <strong>Cost Sheet</strong> is a short worksheet for anyone considering swarms at work: it asks whether the task calls for one, compares the cost with a single agent, and sets a cap and a brake before you run it. The free kit includes the sheet and two Python scripts that calculate costs and limit spending. You only need to read this page to understand it; you need Python 3 to use the kit.</p>
-  <figure class="bigfig"><img src="../assets/banner-grade-en.jpg" alt="The sheet's 6 points: is it worth it, calculate first, single agent versus swarm, budget and brake, cost per result, and the real case of 12,619 denials" loading="lazy"></figure>
+  <figure class="bigfig"><img src="../assets/../capa/capa.png" alt="The sheet's 6 points: is it worth it, calculate first, single agent versus swarm, budget and brake, cost per result, and the real case of 12,619 denials" loading="lazy"></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -294,7 +295,7 @@
   <h2>What you need</h2>
   <p class="sub">Just Python 3 and the downloaded kit. The brake uses the system's file locking (<code>fcntl</code>), so it runs on Linux and macOS. On Windows, use WSL.</p>
   <div class="grid g2">
-    <div class="card"><h3>Download the kit</h3><p>Clone the repository and enter the folder.</p><pre><span class="k">git clone</span> <span class="s"><span class="nw">https://github.com/linnoff88-dev/enxame-com-conta</span></span>
+    <div class="card"><h3>Download the kit</h3><p>Clone the repository and enter the folder.</p><pre><span class="k">git clone</span> <span class="s"><span class="nw">https://github.com/linnoff88-dev/arckhe-enxame-com-conta</span></span>
 <span class="k">cd</span> <span class="nw">enxame-com-conta</span></pre></div>
     <div class="card"><h3>Check that it works</h3><p>All 15 tests should pass.</p><pre><span class="k">python3 <span class="nw">-m</span> unittest discover <span class="nw">-s</span> tests <span class="nw">-v</span></span>
 <span class="c">Ran 15 tests ... OK</span></pre></div>
@@ -398,8 +399,8 @@
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">Standard library</div><div class="pill">No API</div>
     <p style="margin-top:18px">Enxame com Conta · open kit, MIT license ·
-      <a href="https://github.com/linnoff88-dev/enxame-com-conta">linnoff88-dev/enxame-com-conta</a> ·
-      sibling kit: <a href="https://linnoff88-dev.github.io/ Sheet, for splitting Google's /swarm</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-enxame-com-conta">linnoff88-dev/enxame-com-conta</a> ·
+      sibling kit: <a href="https://linnoff88-dev.github.io/arckhe-enxame-com-conta/ Sheet, for splitting Google's /swarm</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

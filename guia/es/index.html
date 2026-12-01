@@ -1,31 +1,32 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Enxame com Conta — la idea es genial, la cuenta no</title>
 <meta name="description" content="Antes de montar un enjambre de agentes de IA, completa la Ficha de la Cuenta: comprueba si vale la pena, estima cuánto cuesta frente a un solo agente, fija un presupuesto y un límite, y mide el costo por resultado útil. Kit gratis en Python, sin API.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -53,8 +54,8 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
-  body.light .btn{background:#FACC15;color:#1a1206}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  body.light .btn{background:#6C67BD;color:#0a0a14}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1100px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -94,7 +95,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere;font-size:.88em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -109,7 +110,7 @@
   .phase .d strong{display:block;margin-bottom:.2em}
   .phase .d span{color:var(--mut);font-size:.92rem}
   .note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amb);border-radius:12px;padding:14px 18px;margin:0 0 24px;color:var(--txt);font-size:.95rem}
-  body.light .note{border-left-color:#EAB308;background:#FEF9C3}
+  body.light .note{border-left-color:#6C67BD;background:#6C67BD}
   .note.warn{border-left-color:#f28b82}
   .tbl{width:100%;border-collapse:collapse;font-size:.92rem}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
@@ -170,7 +171,7 @@
     <a class="sec" href="#tecnico">Kit (técnico)</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/enxame-com-conta" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-enxame-com-conta" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -183,17 +184,17 @@
       <p class="lead">El video muestra a diez agentes trabajando juntos. No muestra la factura. Cada agente vuelve a leerlo todo, conversa con los demás y repite lo que salió mal, y tú pagas cada palabra. La Ficha de la Cuenta, con dos scripts gratis, hace los cálculos antes de ejecutar y pone un límite al gasto.</p>
       <div class="cta">
         <a class="btn" href="#custo">Entender en 5 minutos</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/enxame-com-conta" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-enxame-com-conta" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner La cuenta del enjambre: un edificio de oficinas de noche rodeado por un enjambre de pequeños robots dorados, con una factura larga que sale por una ventana"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner La cuenta del enjambre: un edificio de oficinas de noche rodeado por un enjambre de pequeños robots dorados, con una factura larga que sale por una ventana"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En resumen</span>
   <p>Un <strong>enjambre de agentes</strong> es cuando varias IA trabajan juntas en la misma tarea, cada una en una parte. Funciona, pero cuesta mucho más: la propia Anthropic midió unas <strong>15 veces</strong> más texto procesado que en un chat normal. La <strong>Ficha de la Cuenta</strong> es una hoja breve para quienes piensan usar enjambres en el trabajo: pregunta si la tarea lo requiere, compara el costo con un solo agente y fija un límite y un freno antes de ejecutar. El kit gratis incluye la ficha y dos scripts en Python que hacen los cálculos y controlan el gasto. Para entenderlo, solo tienes que leer; para usar el kit, necesitas Python 3.</p>
-  <figure class="bigfig"><img src="../assets/banner-grade-es.jpg" alt="Los 6 puntos de la ficha: si vale la pena, cálculo previo, un agente frente a un enjambre, presupuesto y freno, costo por resultado y el caso real de los 12.619 rechazos" loading="lazy"></figure>
+  <figure class="bigfig"><img src="../assets/../capa/capa.png" alt="Los 6 puntos de la ficha: si vale la pena, cálculo previo, un agente frente a un enjambre, presupuesto y freno, costo por resultado y el caso real de los 12.619 rechazos" loading="lazy"></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -294,7 +295,7 @@
   <h2>Qué necesitas</h2>
   <p class="sub">Solo Python 3 y el kit descargado. El freno usa el bloqueo de archivos del sistema (<code>fcntl</code>), así que funciona en Linux y macOS; en Windows, usa WSL.</p>
   <div class="grid g2">
-    <div class="card"><h3>Descargar el kit</h3><p>Clona el repositorio y entra en la carpeta.</p><pre><span class="k">git clone</span> <span class="s"><span class="nw">https://github.com/linnoff88-dev/enxame-com-conta</span></span>
+    <div class="card"><h3>Descargar el kit</h3><p>Clona el repositorio y entra en la carpeta.</p><pre><span class="k">git clone</span> <span class="s"><span class="nw">https://github.com/linnoff88-dev/arckhe-enxame-com-conta</span></span>
 <span class="k">cd</span> <span class="nw">enxame-com-conta</span></pre></div>
     <div class="card"><h3>Comprobar que funciona</h3><p>Los 15 tests deben pasar.</p><pre><span class="k">python3 <span class="nw">-m</span> unittest discover <span class="nw">-s</span> tests <span class="nw">-v</span></span>
 <span class="c">Ran 15 tests ... OK</span></pre></div>
@@ -398,8 +399,8 @@
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">Biblioteca estándar</div><div class="pill">Sin API</div>
     <p style="margin-top:18px">Enxame com Conta · kit abierto, licencia MIT ·
-      <a href="https://github.com/linnoff88-dev/enxame-com-conta">linnoff88-dev/enxame-com-conta</a> ·
-      kit hermano: <a href="https://linnoff88-dev.github.io/ del Enjambre, para dividir el /swarm de Google</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-enxame-com-conta">linnoff88-dev/enxame-com-conta</a> ·
+      kit hermano: <a href="https://linnoff88-dev.github.io/arckhe-enxame-com-conta/ del Enjambre, para dividir el /swarm de Google</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

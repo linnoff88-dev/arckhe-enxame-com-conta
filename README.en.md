@@ -1,6 +1,6 @@
 # enxame-com-conta
 
-[![The swarm’s bill](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![The swarm’s bill](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,7 +15,7 @@ using the kit requires Python 3.
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
 
 ---
 
@@ -89,6 +89,6 @@ python3 -m unittest discover -s tests -v
 
 ## Related
 
-- [enxame-antigravity](https://linnoff88-dev.github.io/ the Swarm Cost Sheet for Google’s /swarm (ownership by component, who checks, when to stop).
+- [enxame-antigravity](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/ the Swarm Cost Sheet for Google’s /swarm (ownership by component, who checks, when to stop).
 
 MIT License · ARCKHÉ AI — open and free content.

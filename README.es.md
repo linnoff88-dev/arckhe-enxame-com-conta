@@ -1,6 +1,6 @@
 # enxame-com-conta
 
-[![La cuenta del enjambre](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![La cuenta del enjambre](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ calculan el costo y limitan el gasto. Para entenderlo, basta con leer; para usar
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
 
 ---
 
@@ -87,7 +87,7 @@ python3 -m unittest discover -s tests -v
 
 ## Relacionado
 
-- [enxame-antigravity](https://linnoff88-dev.github.io/ la Ficha del Enjambre para el /swarm de
+- [enxame-antigravity](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/ la Ficha del Enjambre para el /swarm de
   Google (responsable de cada parte, quién revisa, cuándo detenerse).
 
 Licencia MIT · ARCKHÉ AI — contenido abierto y gratuito.
