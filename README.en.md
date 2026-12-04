@@ -1,6 +1,6 @@
 # enxame-com-conta
 
-[![The swarm’s bill](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
+[![The swarm’s bill](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/guia/)](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

@@ -1,6 +1,6 @@
 # enxame-com-conta
 
-[![La cuenta del enjambre](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
+[![La cuenta del enjambre](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/guia/)](https://linnoff88-dev.github.io/arckhe-enxame-com-conta/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
